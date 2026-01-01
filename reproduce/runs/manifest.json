@@ -1,0 +1,402 @@
+[
+  {
+    "id": "positive-feedback",
+    "parameters": "positive-feedback.json",
+    "kind": "N sweep",
+    "in_main_text": true,
+    "source_run": "PFT-baseline-Kfix 2026-09-25 11h47m15s",
+    "figures": {
+      "positive-feedback-CR-size.png": "positive-feedback-CR-size.png",
+      "positive-feedback-average-cost.png": "positive-feedback-average-cost.png",
+      "positive-feedback-average-utility.png": "positive-feedback-average-utility.png",
+      "positive-feedback-cost-per-community.png": "positive-feedback-cost-per-community.png",
+      "positive-feedback-utility-per-community.png": "positive-feedback-utility-per-community.png",
+      "positive-feedback-final-population.png": "positive-feedback-final-population.png"
+    }
+  },
+  {
+    "id": "PFT-250",
+    "parameters": "PFT-250.json",
+    "kind": "N sweep",
+    "in_main_text": false,
+    "source_run": "positive-feedback robustness, short horizons 2026-11-04",
+    "figures": {
+      "PFT-250-CR-size.png": "PFT-250-CR-size.png",
+      "PFT-250-average-cost.png": "PFT-250-average-cost.png",
+      "PFT-250-average-utility.png": "PFT-250-average-utility.png",
+      "PFT-250-cost-per-community.png": "PFT-250-cost-per-community.png",
+      "PFT-250-utility-per-community.png": "PFT-250-utility-per-community.png",
+      "PFT-250-final-population.png": "PFT-250-final-population.png"
+    }
+  },
+  {
+    "id": "PFT-500",
+    "parameters": "PFT-500.json",
+    "kind": "N sweep",
+    "in_main_text": false,
+    "source_run": "positive-feedback robustness, short horizons 2026-11-04",
+    "figures": {
+      "PFT-500-CR-size.png": "PFT-500-CR-size.png",
+      "PFT-500-average-cost.png": "PFT-500-average-cost.png",
+      "PFT-500-average-utility.png": "PFT-500-average-utility.png",
+      "PFT-500-cost-per-community.png": "PFT-500-cost-per-community.png",
+      "PFT-500-utility-per-community.png": "PFT-500-utility-per-community.png",
+      "PFT-500-final-population.png": "PFT-500-final-population.png"
+    }
+  },
+  {
+    "id": "PFT-1500",
+    "parameters": "PFT-1500.json",
+    "kind": "N sweep",
+    "in_main_text": false,
+    "source_run": "positive-feedback robustness 2026-10-29",
+    "figures": {
+      "PFT-1500-CR-size.png": "PFT-1500-CR-size.png",
+      "PFT-1500-average-cost.png": "PFT-1500-average-cost.png",
+      "PFT-1500-average-utility.png": "PFT-1500-average-utility.png",
+      "PFT-1500-cost-per-community.png": "PFT-1500-cost-per-community.png",
+      "PFT-1500-utility-per-community.png": "PFT-1500-utility-per-community.png",
+      "PFT-1500-final-population.png": "PFT-1500-final-population.png"
+    }
+  },
+  {
+    "id": "PFT-3000",
+    "parameters": "PFT-3000.json",
+    "kind": "N sweep",
+    "in_main_text": false,
+    "source_run": "PFT-3000-Kfix 2026-09-25 12h39m59s",
+    "figures": {
+      "PFT-3000-CR-size.png": "PFT-3000-CR-size.png",
+      "PFT-3000-average-cost.png": "PFT-3000-average-cost.png",
+      "PFT-3000-average-utility.png": "PFT-3000-average-utility.png",
+      "PFT-3000-cost-per-community.png": "PFT-3000-cost-per-community.png",
+      "PFT-3000-utility-per-community.png": "PFT-3000-utility-per-community.png",
+      "PFT-3000-final-population.png": "PFT-3000-final-population.png"
+    }
+  },
+  {
+    "id": "PFT-phi-0.1",
+    "parameters": "PFT-phi-0.1.json",
+    "kind": "N sweep",
+    "in_main_text": false,
+    "source_run": "positive-feedback robustness 2026-10-29",
+    "figures": {
+      "PFT-phi-0.1-CR-size.png": "PFT-phi-0.1-CR-size.png",
+      "PFT-phi-0.1-average-cost.png": "PFT-phi-0.1-average-cost.png",
+      "PFT-phi-0.1-average-utility.png": "PFT-phi-0.1-average-utility.png",
+      "PFT-phi-0.1-cost-per-community.png": "PFT-phi-0.1-cost-per-community.png",
+      "PFT-phi-0.1-utility-per-community.png": "PFT-phi-0.1-utility-per-community.png",
+      "PFT-phi-0.1-final-population.png": "PFT-phi-0.1-final-population.png"
+    }
+  },
+  {
+    "id": "PFT-phi-0.5",
+    "parameters": "PFT-phi-0.5.json",
+    "kind": "N sweep",
+    "in_main_text": false,
+    "source_run": "positive-feedback robustness 2026-10-29",
+    "figures": {
+      "PFT-phi-0.5-CR-size.png": "PFT-phi-0.5-CR-size.png",
+      "PFT-phi-0.5-average-cost.png": "PFT-phi-0.5-average-cost.png",
+      "PFT-phi-0.5-average-utility.png": "PFT-phi-0.5-average-utility.png",
+      "PFT-phi-0.5-cost-per-community.png": "PFT-phi-0.5-cost-per-community.png",
+      "PFT-phi-0.5-utility-per-community.png": "PFT-phi-0.5-utility-per-community.png",
+      "PFT-phi-0.5-final-population.png": "PFT-phi-0.5-final-population.png"
+    }
+  },
+  {
+    "id": "PFT-phi-0.7",
+    "parameters": "PFT-phi-0.7.json",
+    "kind": "N sweep",
+    "in_main_text": false,
+    "source_run": "positive-feedback robustness 2026-10-29",
+    "figures": {
+      "PFT-phi-0.7-CR-size.png": "PFT-phi-0.7-CR-size.png",
+      "PFT-phi-0.7-average-cost.png": "PFT-phi-0.7-average-cost.png",
+      "PFT-phi-0.7-average-utility.png": "PFT-phi-0.7-average-utility.png",
+      "PFT-phi-0.7-cost-per-community.png": "PFT-phi-0.7-cost-per-community.png",
+      "PFT-phi-0.7-utility-per-community.png": "PFT-phi-0.7-utility-per-community.png",
+      "PFT-phi-0.7-final-population.png": "PFT-phi-0.7-final-population.png"
+    }
+  },
+  {
+    "id": "PFT-phi-0.9",
+    "parameters": "PFT-phi-0.9.json",
+    "kind": "N sweep",
+    "in_main_text": false,
+    "source_run": "positive-feedback robustness 2026-10-29",
+    "figures": {
+      "PFT-phi-0.9-CR-size.png": "PFT-phi-0.9-CR-size.png",
+      "PFT-phi-0.9-average-cost.png": "PFT-phi-0.9-average-cost.png",
+      "PFT-phi-0.9-average-utility.png": "PFT-phi-0.9-average-utility.png",
+      "PFT-phi-0.9-cost-per-community.png": "PFT-phi-0.9-cost-per-community.png",
+      "PFT-phi-0.9-utility-per-community.png": "PFT-phi-0.9-utility-per-community.png",
+      "PFT-phi-0.9-final-population.png": "PFT-phi-0.9-final-population.png"
+    }
+  },
+  {
+    "id": "PFT-phi-1.3",
+    "parameters": "PFT-phi-1.3.json",
+    "kind": "N sweep",
+    "in_main_text": false,
+    "source_run": "positive-feedback robustness, phi and psi above one 2026-11-05",
+    "figures": {
+      "PFT-phi-1.3-CR-size.png": "PFT-phi-1.3-CR-size.png",
+      "PFT-phi-1.3-average-cost.png": "PFT-phi-1.3-average-cost.png",
+      "PFT-phi-1.3-average-utility.png": "PFT-phi-1.3-average-utility.png",
+      "PFT-phi-1.3-cost-per-community.png": "PFT-phi-1.3-cost-per-community.png",
+      "PFT-phi-1.3-utility-per-community.png": "PFT-phi-1.3-utility-per-community.png",
+      "PFT-phi-1.3-final-population.png": "PFT-phi-1.3-final-population.png"
+    }
+  },
+  {
+    "id": "PFT-psi-0.1",
+    "parameters": "PFT-psi-0.1.json",
+    "kind": "N sweep",
+    "in_main_text": false,
+    "source_run": "positive-feedback robustness 2026-10-29",
+    "figures": {
+      "PFT-psi-0.1-CR-size.png": "PFT-psi-0.1-CR-size.png",
+      "PFT-psi-0.1-average-cost.png": "PFT-psi-0.1-average-cost.png",
+      "PFT-psi-0.1-average-utility.png": "PFT-psi-0.1-average-utility.png",
+      "PFT-psi-0.1-cost-per-community.png": "PFT-psi-0.1-cost-per-community.png",
+      "PFT-psi-0.1-utility-per-community.png": "PFT-psi-0.1-utility-per-community.png",
+      "PFT-psi-0.1-final-population.png": "PFT-psi-0.1-final-population.png"
+    }
+  },
+  {
+    "id": "PFT-psi-0.3",
+    "parameters": "PFT-psi-0.3.json",
+    "kind": "N sweep",
+    "in_main_text": false,
+    "source_run": "positive-feedback robustness 2026-10-29",
+    "figures": {
+      "PFT-psi-0.3-CR-size.png": "PFT-psi-0.3-CR-size.png",
+      "PFT-psi-0.3-average-cost.png": "PFT-psi-0.3-average-cost.png",
+      "PFT-psi-0.3-average-utility.png": "PFT-psi-0.3-average-utility.png",
+      "PFT-psi-0.3-cost-per-community.png": "PFT-psi-0.3-cost-per-community.png",
+      "PFT-psi-0.3-utility-per-community.png": "PFT-psi-0.3-utility-per-community.png",
+      "PFT-psi-0.3-final-population.png": "PFT-psi-0.3-final-population.png"
+    }
+  },
+  {
+    "id": "PFT-psi-0.5",
+    "parameters": "PFT-psi-0.5.json",
+    "kind": "N sweep",
+    "in_main_text": false,
+    "source_run": "positive-feedback robustness 2026-10-29",
+    "figures": {
+      "PFT-psi-0.5-CR-size.png": "PFT-psi-0.5-CR-size.png",
+      "PFT-psi-0.5-average-cost.png": "PFT-psi-0.5-average-cost.png",
+      "PFT-psi-0.5-average-utility.png": "PFT-psi-0.5-average-utility.png",
+      "PFT-psi-0.5-cost-per-community.png": "PFT-psi-0.5-cost-per-community.png",
+      "PFT-psi-0.5-utility-per-community.png": "PFT-psi-0.5-utility-per-community.png",
+      "PFT-psi-0.5-final-population.png": "PFT-psi-0.5-final-population.png"
+    }
+  },
+  {
+    "id": "PFT-psi-0.9",
+    "parameters": "PFT-psi-0.9.json",
+    "kind": "N sweep",
+    "in_main_text": false,
+    "source_run": "positive-feedback robustness 2026-10-29",
+    "figures": {
+      "PFT-psi-0.9-CR-size.png": "PFT-psi-0.9-CR-size.png",
+      "PFT-psi-0.9-average-cost.png": "PFT-psi-0.9-average-cost.png",
+      "PFT-psi-0.9-average-utility.png": "PFT-psi-0.9-average-utility.png",
+      "PFT-psi-0.9-cost-per-community.png": "PFT-psi-0.9-cost-per-community.png",
+      "PFT-psi-0.9-utility-per-community.png": "PFT-psi-0.9-utility-per-community.png",
+      "PFT-psi-0.9-final-population.png": "PFT-psi-0.9-final-population.png"
+    }
+  },
+  {
+    "id": "PFT-psi-1.3",
+    "parameters": "PFT-psi-1.3.json",
+    "kind": "N sweep",
+    "in_main_text": false,
+    "source_run": "positive-feedback robustness, phi and psi above one 2026-11-05",
+    "figures": {
+      "PFT-psi-1.3-CR-size.png": "PFT-psi-1.3-CR-size.png",
+      "PFT-psi-1.3-average-cost.png": "PFT-psi-1.3-average-cost.png",
+      "PFT-psi-1.3-average-utility.png": "PFT-psi-1.3-average-utility.png",
+      "PFT-psi-1.3-cost-per-community.png": "PFT-psi-1.3-cost-per-community.png",
+      "PFT-psi-1.3-utility-per-community.png": "PFT-psi-1.3-utility-per-community.png",
+      "PFT-psi-1.3-final-population.png": "PFT-psi-1.3-final-population.png"
+    }
+  },
+  {
+    "id": "PFT-gamma",
+    "parameters": "PFT-gamma.json",
+    "kind": "N sweep",
+    "in_main_text": false,
+    "source_run": "PFT-gamma-Kfix 2026-09-25 12h24m30s",
+    "figures": {
+      "PFT-gamma-CR-size.png": "PFT-gamma-CR-size.png",
+      "PFT-gamma-average-cost.png": "PFT-gamma-average-cost.png",
+      "PFT-gamma-average-utility.png": "PFT-gamma-average-utility.png",
+      "PFT-gamma-cost-per-community.png": "PFT-gamma-cost-per-community.png",
+      "PFT-gamma-utility-per-community.png": "PFT-gamma-utility-per-community.png",
+      "PFT-gamma-final-population.png": "PFT-gamma-final-population.png"
+    }
+  },
+  {
+    "id": "PFT-high-variance",
+    "parameters": "PFT-high-variance.json",
+    "kind": "N sweep",
+    "in_main_text": false,
+    "source_run": "PFT-high-variance-Kfix 2026-09-25 12h32m27s",
+    "figures": {
+      "PFT-high-variance-CR-size.png": "PFT-high-variance-CR-size.png",
+      "PFT-high-variance-average-cost.png": "PFT-high-variance-average-cost.png",
+      "PFT-high-variance-average-utility.png": "PFT-high-variance-average-utility.png",
+      "PFT-high-variance-cost-per-community.png": "PFT-high-variance-cost-per-community.png",
+      "PFT-high-variance-utility-per-community.png": "PFT-high-variance-utility-per-community.png",
+      "PFT-high-variance-final-population.png": "PFT-high-variance-final-population.png"
+    }
+  },
+  {
+    "id": "PFT-increasing-cost",
+    "parameters": "PFT-increasing-cost.json",
+    "kind": "N sweep",
+    "in_main_text": false,
+    "source_run": "PFT-increasing-cost-Kfix 2026-09-25 12h53m20s",
+    "figures": {
+      "PFT-increasing-cost-CR-size.png": "PFT-increasing-cost-CR-size.png",
+      "PFT-increasing-cost-average-cost.png": "PFT-increasing-cost-average-cost.png",
+      "PFT-increasing-cost-average-utility.png": "PFT-increasing-cost-average-utility.png",
+      "PFT-increasing-cost-cost-per-community.png": "PFT-increasing-cost-cost-per-community.png",
+      "PFT-increasing-cost-utility-per-community.png": "PFT-increasing-cost-utility-per-community.png",
+      "PFT-increasing-cost-final-population.png": "PFT-increasing-cost-final-population.png"
+    }
+  },
+  {
+    "id": "PFT-diminishing-returns",
+    "parameters": "PFT-diminishing-returns.json",
+    "kind": "N sweep",
+    "in_main_text": false,
+    "source_run": "PFT-diminishing-returns-Kfix 2026-09-25 13h00m56s",
+    "figures": {
+      "PFT-diminishing-returns-CR-size.png": "PFT-diminishing-returns-CR-size.png",
+      "PFT-diminishing-returns-average-cost.png": "PFT-diminishing-returns-average-cost.png",
+      "PFT-diminishing-returns-average-utility.png": "PFT-diminishing-returns-average-utility.png",
+      "PFT-diminishing-returns-cost-per-community.png": "PFT-diminishing-returns-cost-per-community.png",
+      "PFT-diminishing-returns-utility-per-community.png": "PFT-diminishing-returns-utility-per-community.png",
+      "PFT-diminishing-returns-final-population.png": "PFT-diminishing-returns-final-population.png"
+    }
+  },
+  {
+    "id": "PFT-population-shocks",
+    "parameters": "PFT-population-shocks.json",
+    "kind": "N sweep",
+    "in_main_text": false,
+    "source_run": "PFT-population-shocks-Kfix 2026-09-25 11h54m06s",
+    "figures": {
+      "PFT-population-shocks-CR-size.png": "PFT-population-shocks-CR-size.png",
+      "PFT-population-shocks-average-cost.png": "PFT-population-shocks-average-cost.png",
+      "PFT-population-shocks-average-utility.png": "PFT-population-shocks-average-utility.png",
+      "PFT-population-shocks-cost-per-community.png": "PFT-population-shocks-cost-per-community.png",
+      "PFT-population-shocks-utility-per-community.png": "PFT-population-shocks-utility-per-community.png",
+      "PFT-population-shocks-final-population.png": "PFT-population-shocks-final-population.png"
+    }
+  },
+  {
+    "id": "PFT-variant-shocks-sd0.1",
+    "parameters": "PFT-variant-shocks-sd0.1.json",
+    "kind": "N sweep",
+    "in_main_text": false,
+    "source_run": "variant-shock-sd 2026-11-16",
+    "figures": {
+      "PFT-variant-shocks-sd010-CR-size.png": "PFT-variant-shocks-sd0.1-CR-size.png",
+      "PFT-variant-shocks-sd010-average-cost.png": "PFT-variant-shocks-sd0.1-average-cost.png",
+      "PFT-variant-shocks-sd010-average-utility.png": "PFT-variant-shocks-sd0.1-average-utility.png",
+      "PFT-variant-shocks-sd010-cost-per-community.png": "PFT-variant-shocks-sd0.1-cost-per-community.png",
+      "PFT-variant-shocks-sd010-utility-per-community.png": "PFT-variant-shocks-sd0.1-utility-per-community.png",
+      "PFT-variant-shocks-sd010-final-population.png": "PFT-variant-shocks-sd0.1-final-population.png"
+    }
+  },
+  {
+    "id": "PFT-variant-shocks-sd0.25",
+    "parameters": "PFT-variant-shocks-sd0.25.json",
+    "kind": "N sweep",
+    "in_main_text": false,
+    "source_run": "variant-shock-sd 2026-11-16",
+    "figures": {
+      "PFT-variant-shocks-sd025-CR-size.png": "PFT-variant-shocks-sd0.25-CR-size.png",
+      "PFT-variant-shocks-sd025-average-cost.png": "PFT-variant-shocks-sd0.25-average-cost.png",
+      "PFT-variant-shocks-sd025-average-utility.png": "PFT-variant-shocks-sd0.25-average-utility.png",
+      "PFT-variant-shocks-sd025-cost-per-community.png": "PFT-variant-shocks-sd0.25-cost-per-community.png",
+      "PFT-variant-shocks-sd025-utility-per-community.png": "PFT-variant-shocks-sd0.25-utility-per-community.png",
+      "PFT-variant-shocks-sd025-final-population.png": "PFT-variant-shocks-sd0.25-final-population.png"
+    }
+  },
+  {
+    "id": "PFT-variant-shocks",
+    "parameters": "PFT-variant-shocks.json",
+    "kind": "N sweep",
+    "in_main_text": false,
+    "source_run": "PFT-variant-shocks-Kfix 2026-09-25 12h01m07s",
+    "figures": {
+      "PFT-variant-shocks-CR-size.png": "PFT-variant-shocks-CR-size.png",
+      "PFT-variant-shocks-average-cost.png": "PFT-variant-shocks-average-cost.png",
+      "PFT-variant-shocks-average-utility.png": "PFT-variant-shocks-average-utility.png",
+      "PFT-variant-shocks-cost-per-community.png": "PFT-variant-shocks-cost-per-community.png",
+      "PFT-variant-shocks-utility-per-community.png": "PFT-variant-shocks-utility-per-community.png",
+      "PFT-variant-shocks-final-population.png": "PFT-variant-shocks-final-population.png"
+    }
+  },
+  {
+    "id": "PFT-small-increase-g",
+    "parameters": "PFT-small-increase-g.json",
+    "kind": "N sweep",
+    "in_main_text": false,
+    "source_run": "PFT-small-increase-g-Kfix 2026-09-25 12h08m37s",
+    "figures": {
+      "PFT-small-increase-g-CR-size.png": "PFT-small-increase-g-CR-size.png",
+      "PFT-small-increase-g-average-cost.png": "PFT-small-increase-g-average-cost.png",
+      "PFT-small-increase-g-average-utility.png": "PFT-small-increase-g-average-utility.png",
+      "PFT-small-increase-g-cost-per-community.png": "PFT-small-increase-g-cost-per-community.png",
+      "PFT-small-increase-g-utility-per-community.png": "PFT-small-increase-g-utility-per-community.png",
+      "PFT-small-increase-g-final-population.png": "PFT-small-increase-g-final-population.png"
+    }
+  },
+  {
+    "id": "PFT-large-increase-g",
+    "parameters": "PFT-large-increase-g.json",
+    "kind": "N sweep",
+    "in_main_text": true,
+    "source_run": "PFT-large-increase-g-Kfix 2026-09-25 12h16m21s",
+    "figures": {
+      "PFT-large-increase-g-CR-size.png": "PFT-large-increase-g-CR-size.png",
+      "PFT-large-increase-g-average-cost.png": "PFT-large-increase-g-average-cost.png",
+      "PFT-large-increase-g-average-utility.png": "PFT-large-increase-g-average-utility.png",
+      "PFT-large-increase-g-cost-per-community.png": "PFT-large-increase-g-cost-per-community.png",
+      "PFT-large-increase-g-utility-per-community.png": "PFT-large-increase-g-utility-per-community.png",
+      "PFT-large-increase-g-final-population.png": "PFT-large-increase-g-final-population.png"
+    }
+  },
+  {
+    "id": "thresholds-with-PFT",
+    "parameters": "thresholds-with-PFT.json",
+    "kind": "eta sweep",
+    "in_main_text": false,
+    "source_run": "Thresholds with PFT Kfix 2026-09-25 14h30m54s",
+    "figures": {
+      "thresholds-with-PFT-CR-size-vs-eta.png": "thresholds-with-PFT-CR-size-vs-eta.png",
+      "thresholds-with-PFT-cost-per-community-vs-eta.png": "thresholds-with-PFT-cost-per-community-vs-eta.png",
+      "thresholds-with-PFT-final-population-vs-eta.png": "thresholds-with-PFT-final-population-vs-eta.png",
+      "thresholds-with-PFT-utility-per-community-vs-eta.png": "thresholds-with-PFT-utility-per-community-vs-eta.png",
+      "thresholds-with-PFT.png": "thresholds-with-PFT_thresholds-vs-eta.png",
+      "PFT-costs-vs-eta.png": "thresholds-with-PFT-average-cost-vs-eta.png",
+      "PFT-utilities-vs-eta.png": "thresholds-with-PFT-average-utility-vs-eta.png"
+    }
+  },
+  {
+    "id": "basic-model",
+    "parameters": "basic-model.json",
+    "kind": "N sweep",
+    "in_main_text": false,
+    "source_run": "basic-model 2026-09-16 14h51m53s",
+    "figures": {},
+    "note": "No feedback, same seeds as positive-feedback; used for Table 5 only."
+  }
+]

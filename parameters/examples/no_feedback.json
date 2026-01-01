@@ -1,0 +1,8 @@
+{
+    "description": "Basic Model without positive feedback: population size stays fixed",
+    "model_name": "no-feedback",
+    "positive_feedback": false,
+    "rho_0": 0.0,
+    "rho_U": 0.0,
+    "K": 1250
+}

@@ -1,0 +1,11 @@
+{
+    "description": "Thresholds across the innovation rate eta (coarse grid)",
+    "model_name": "eta-sweep",
+    "compute_CR_stats": false,
+    "compute_eta_sweep": true,
+    "eta_min": 0.0005,
+    "eta_max": 0.012,
+    "eta_steps": 5,
+    "repeat": 8,
+    "N_steps": 15
+}

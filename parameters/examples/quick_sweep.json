@@ -1,0 +1,6 @@
+{
+    "description": "Quick sweep across population size (a few minutes)",
+    "model_name": "quick-sweep",
+    "repeat": 4,
+    "N_steps": 10
+}

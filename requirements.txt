@@ -1,0 +1,8 @@
+# Tested with Python 3.11.7 and these versions.
+numpy==1.26.4
+pandas==2.1.4
+scipy==1.15.3
+statsmodels==0.14.0
+matplotlib==3.8.0
+# for the tests only
+pytest==7.4.0

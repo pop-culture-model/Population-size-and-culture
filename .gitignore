@@ -1,0 +1,18 @@
+
+.DS_Store
+*.log
+sim log*/
+simulation*/
+Simulation results/
+__pycache__*/
+data_archive/
+graphs*/
+*.gsheet
+*.gdoc
+parameters/last_sim_parameters.json
+parameters/parameters.json
+paper_reproduction/
+
+# Saved replicates of the 15000-cycle run (regenerate with reproduce_paper.py)
+reproduce/long_run/data/*_parts/
+reproduce/long_run/data/long_pf*_ts.csv.gz

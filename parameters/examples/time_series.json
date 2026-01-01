@@ -1,0 +1,8 @@
+{
+    "description": "CR over time at one population size",
+    "model_name": "time-series-N30",
+    "compute_CR_stats": false,
+    "compute_time_series": true,
+    "N": 30,
+    "repeat": 10
+}

@@ -1,0 +1,9 @@
+[
+ "graphs/sweep-eta-CR-size-vs-eta.png",
+ "graphs/sweep-eta-average-cost-vs-eta.png",
+ "graphs/sweep-eta-average-utility-vs-eta.png",
+ "graphs/sweep-eta-cost-per-community-vs-eta.png",
+ "graphs/sweep-eta-final-population-vs-eta.png",
+ "graphs/sweep-eta-utility-per-community-vs-eta.png",
+ "graphs/sweep-eta_thresholds-vs-eta.png"
+]
